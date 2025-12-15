@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+# local_chatbot.py - Vygenerováno Self-Healing skriptem
+import os, sys
+def get_ai_response(query):
+    query_lower = query.lower()
+    if "status" in query_lower:
+        return "Systémové jádro běží stabilně. WebGUI na 8080."
+    return "Ahoj! Jsem lokální AI poradce Starko Dev Master."
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        print(get_ai_response(" ".join(sys.argv[1:])))
+    else:
+        print(get_ai_response("status"))
